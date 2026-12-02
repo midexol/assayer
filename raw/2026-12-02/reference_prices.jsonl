@@ -1008,3 +1008,8 @@
 {"ts": "2026-12-02T16:45:00.256080+00:00", "ticker": "QQQ", "price": 665.5, "quote_ts": "2026-12-02T16:44:43+00:00", "market_open": true, "source": "finnhub"}
 {"ts": "2026-12-02T16:45:00.256080+00:00", "ticker": "SPY", "price": 738.8, "quote_ts": "2026-12-02T16:44:42+00:00", "market_open": true, "source": "finnhub"}
 {"ts": "2026-12-02T16:45:00.256080+00:00", "ticker": "TSLA", "price": 422.77, "quote_ts": "2026-12-02T16:44:42+00:00", "market_open": true, "source": "finnhub"}
+{"ts": "2026-12-02T16:50:00.550884+00:00", "ticker": "AAPL", "price": 350.83, "quote_ts": "2026-12-02T16:49:36+00:00", "market_open": true, "source": "finnhub"}
+{"ts": "2026-12-02T16:50:00.550884+00:00", "ticker": "NVDA", "price": 151.5, "quote_ts": "2026-12-02T16:49:36+00:00", "market_open": true, "source": "finnhub"}
+{"ts": "2026-12-02T16:50:00.550884+00:00", "ticker": "QQQ", "price": 665.68, "quote_ts": "2026-12-02T16:49:36+00:00", "market_open": true, "source": "finnhub"}
+{"ts": "2026-12-02T16:50:00.550884+00:00", "ticker": "SPY", "price": 738.76, "quote_ts": "2026-12-02T16:49:36+00:00", "market_open": true, "source": "finnhub"}
+{"ts": "2026-12-02T16:50:00.550884+00:00", "ticker": "TSLA", "price": 422.57, "quote_ts": "2026-12-02T16:49:35+00:00", "market_open": true, "source": "finnhub"}
