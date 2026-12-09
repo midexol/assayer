@@ -978,3 +978,12 @@
 {"ts": "2026-12-09T16:15:01.788409+00:00", "source": "quotes", "venue_id": "solana:AAPLon", "error": "QuoteError: Jupiter returned no route: No routes found"}
 {"ts": "2026-12-09T16:15:01.788409+00:00", "source": "quotes", "venue_id": "solana:SPYon", "error": "QuoteError: Jupiter returned no route: No routes found"}
 {"ts": "2026-12-09T16:15:01.788409+00:00", "source": "quotes", "venue_id": "solana:QQQon", "error": "QuoteError: Jupiter returned no route: No routes found"}
+{"ts": "2026-12-09T16:20:01.882769+00:00", "source": "quotes", "venue_id": "solana:NVDAon", "error": "QuoteError: https://lite-api.jup.ag/swap/v1/quote: failed after 3 retries: 500 from https://lite-api.jup.ag/swap/v1/quote"}
+{"ts": "2026-12-09T16:20:01.882769+00:00", "source": "quotes", "venue_id": "solana:NVDAx", "error": "QuoteError: https://lite-api.jup.ag/swap/v1/quote: failed after 3 retries: 500 from https://lite-api.jup.ag/swap/v1/quote"}
+{"ts": "2026-12-09T16:20:01.882769+00:00", "source": "quotes", "venue_id": "solana:TSLAon", "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"}
+{"ts": "2026-12-09T16:20:01.882769+00:00", "source": "quotes", "venue_id": "solana:TSLAx", "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"}
+{"ts": "2026-12-09T16:20:01.882769+00:00", "source": "quotes", "venue_id": "solana:AAPLon", "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"}
+{"ts": "2026-12-09T16:20:01.882769+00:00", "source": "quotes", "venue_id": "solana:AAPLx", "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"}
+{"ts": "2026-12-09T16:20:01.882769+00:00", "source": "quotes", "venue_id": "solana:SPYon", "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"}
+{"ts": "2026-12-09T16:20:01.882769+00:00", "source": "quotes", "venue_id": "solana:SPYx", "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"}
+{"ts": "2026-12-09T16:20:01.882769+00:00", "source": "quotes", "venue_id": "solana:QQQon", "error": "QuoteError: Jupiter returned no route: No routes found"}
