@@ -1378,3 +1378,8 @@
 {"ts": "2026-12-18T22:55:01.140640+00:00", "source": "quotes", "venue_id": "solana:AAPLon", "error": "QuoteError: Jupiter returned no route: No routes found"}
 {"ts": "2026-12-18T22:55:01.140640+00:00", "source": "quotes", "venue_id": "solana:SPYon", "error": "QuoteError: Jupiter returned no route: No routes found"}
 {"ts": "2026-12-18T22:55:01.140640+00:00", "source": "quotes", "venue_id": "solana:QQQon", "error": "QuoteError: Jupiter returned no route: No routes found"}
+{"ts": "2026-12-18T23:00:02.267819+00:00", "source": "quotes", "venue_id": "solana:NVDAon", "error": "QuoteError: Jupiter returned no route: No routes found"}
+{"ts": "2026-12-18T23:00:02.267819+00:00", "source": "quotes", "venue_id": "solana:TSLAon", "error": "QuoteError: Jupiter returned no route: No routes found"}
+{"ts": "2026-12-18T23:00:02.267819+00:00", "source": "quotes", "venue_id": "solana:AAPLon", "error": "QuoteError: Jupiter returned no route: No routes found"}
+{"ts": "2026-12-18T23:00:02.267819+00:00", "source": "quotes", "venue_id": "solana:SPYon", "error": "QuoteError: Jupiter returned no route: No routes found"}
+{"ts": "2026-12-18T23:00:02.267819+00:00", "source": "quotes", "venue_id": "solana:QQQon", "error": "QuoteError: Jupiter returned no route: No routes found"}
