@@ -73,3 +73,4 @@
 {"ts": "2026-12-30T06:00:02.124217+00:00", "source": "quotes", "venue_id": "solana:SPYon", "error": "QuoteError: Jupiter returned no route: The route plan does not consume all the amount, please lower your amount"}
 {"ts": "2026-12-30T06:05:00.933344+00:00", "source": "quotes", "venue_id": "solana:SPYon", "error": "QuoteError: Jupiter returned no route: The route plan does not consume all the amount, please lower your amount"}
 {"ts": "2026-12-30T06:10:01.982210+00:00", "source": "quotes", "venue_id": "solana:SPYon", "error": "QuoteError: Jupiter returned no route: The route plan does not consume all the amount, please lower your amount"}
+{"ts": "2026-12-30T06:15:01.763581+00:00", "source": "quotes", "venue_id": "solana:SPYon", "error": "QuoteError: Jupiter returned no route: The route plan does not consume all the amount, please lower your amount"}
