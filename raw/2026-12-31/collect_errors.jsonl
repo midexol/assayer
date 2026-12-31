@@ -7,3 +7,7 @@
 {"ts": "2026-12-31T17:30:01.014576+00:00", "source": "quotes", "venue_id": "bsc:SPYon", "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"}
 {"ts": "2026-12-31T17:30:01.014576+00:00", "source": "quotes", "venue_id": "ethereum:QQQon", "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"}
 {"ts": "2026-12-31T17:30:01.014576+00:00", "source": "quotes", "venue_id": "bsc:QQQon", "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"}
+{"ts": "2026-12-31T18:00:02.094578+00:00", "source": "quotes", "venue_id": "ethereum:SPYon", "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"}
+{"ts": "2026-12-31T18:00:02.094578+00:00", "source": "quotes", "venue_id": "bsc:SPYon", "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"}
+{"ts": "2026-12-31T18:00:02.094578+00:00", "source": "quotes", "venue_id": "ethereum:QQQon", "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"}
+{"ts": "2026-12-31T18:00:02.094578+00:00", "source": "quotes", "venue_id": "bsc:QQQon", "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"}
