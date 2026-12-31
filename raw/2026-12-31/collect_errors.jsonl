@@ -1,1 +1,9 @@
 {"ts": "2026-12-31T16:55:01.335491+00:00", "source": "quotes", "venue_id": "solana:SPYon", "error": "QuoteError: Jupiter returned no route: The route plan does not consume all the amount, please lower your amount"}
+{"ts": "2026-12-31T17:30:01.014576+00:00", "source": "quotes", "venue_id": "ethereum:TSLAon", "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"}
+{"ts": "2026-12-31T17:30:01.014576+00:00", "source": "quotes", "venue_id": "bsc:TSLAon", "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"}
+{"ts": "2026-12-31T17:30:01.014576+00:00", "source": "quotes", "venue_id": "ethereum:AAPLon", "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"}
+{"ts": "2026-12-31T17:30:01.014576+00:00", "source": "quotes", "venue_id": "bsc:AAPLon", "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"}
+{"ts": "2026-12-31T17:30:01.014576+00:00", "source": "quotes", "venue_id": "ethereum:SPYon", "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"}
+{"ts": "2026-12-31T17:30:01.014576+00:00", "source": "quotes", "venue_id": "bsc:SPYon", "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"}
+{"ts": "2026-12-31T17:30:01.014576+00:00", "source": "quotes", "venue_id": "ethereum:QQQon", "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"}
+{"ts": "2026-12-31T17:30:01.014576+00:00", "source": "quotes", "venue_id": "bsc:QQQon", "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"}
