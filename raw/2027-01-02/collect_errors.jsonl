@@ -95,3 +95,4 @@
 {"ts": "2027-01-02T07:50:01.177843+00:00", "source": "quotes", "venue_id": "solana:QQQon", "error": "QuoteError: Jupiter returned no route: No routes found"}
 {"ts": "2027-01-02T07:55:01.551971+00:00", "source": "quotes", "venue_id": "solana:QQQon", "error": "QuoteError: Jupiter returned no route: No routes found"}
 {"ts": "2027-01-02T08:00:01.756018+00:00", "source": "quotes", "venue_id": "solana:QQQon", "error": "QuoteError: Jupiter returned no route: No routes found"}
+{"ts": "2027-01-02T08:05:00.842399+00:00", "source": "quotes", "venue_id": "solana:QQQon", "error": "QuoteError: Jupiter returned no route: No routes found"}
